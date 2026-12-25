@@ -4,6 +4,7 @@ import pandas as pd
 from datetime import datetime
 
 models = [
+    ("Maqai S1", "2026-12-25", 63.8),
     ("Gemini-2.5-Pro", "2025-03-25", 63.3),
     ("Gemini-2.5-Flash", "2025-04-17", 62.1),
     ("Qwen3-235B-A22B-Thinking-2507", "2025-07-25", 60.6),
